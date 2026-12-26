@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Media Buying &amp; Agency | Kareem Hasna</title>
+  <meta name="description" content="Kareem Hasna, media buyer and owner of Karizma Media. Paid ads and content for 15+ successful businesses in Lebanon."/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#050505;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:
+      radial-gradient(circle at 15% 20%, rgba(255,255,255,0.12), transparent 28%),
+      radial-gradient(circle at 80% 10%, rgba(180,180,180,0.14), transparent 30%),
+      radial-gradient(circle at 50% 90%, rgba(255,255,255,0.08), transparent 35%),
+      linear-gradient(135deg,#030303 0%,#111111 45%,#1f1f1f 100%);
+      z-index:-3;
+    }
+
+    .container{
+      width:min(1180px,92%);
+      margin:auto;
+    }
+
+    nav{
+      margin-top:20px;
+      padding:18px 26px;
+      border:1px solid rgba(255,255,255,0.12);
+      background:rgba(255,255,255,0.05);
+      backdrop-filter:blur(20px);
+      border-radius:24px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-family:'Orbitron',sans-serif;
+      font-size:22px;
+      font-weight:900;
+      background:linear-gradient(90deg,#fff,#9ca3af);
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+
+    .nav-links a{
+      color:#d1d5db;
+      text-decoration:none;
+      margin-left:24px;
+      transition:.3s;
+    }
+
+    .nav-links a:hover{
+      color:white;
+    }
+
+    .hero{
+      min-height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .tag{
+      color:#d1d5db;
+      letter-spacing:4px;
+      text-transform:uppercase;
+      font-size:13px;
+      margin-bottom:20px;
+    }
+
+    .hero h1{
+      font-family:'Orbitron',sans-serif;
+      font-size:clamp(50px,8vw,90px);
+      margin-bottom:25px;
+    }
+
+    .gradient{
+      background:linear-gradient(90deg,#fff,#d1d5db,#6b7280);
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+
+    .hero p{
+      max-width:850px;
+      margin:auto;
+      line-height:1.8;
+      color:#cbd5e1;
+      font-size:20px;
+    }
+
+    .buttons{
+      margin-top:40px;
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      padding:15px 28px;
+      border-radius:18px;
+      text-decoration:none;
+      color:white;
+      transition:.3s;
+      font-weight:600;
+    }
+
+    .btn-main{
+      background:linear-gradient(90deg,#1f2937,#6b7280);
+      box-shadow:0 0 35px rgba(255,255,255,.12);
+    }
+
+    .btn-outline{
+      border:1px solid rgba(255,255,255,.15);
+      background:rgba(255,255,255,.05);
+    }
+
+    .btn:hover{
+      transform:translateY(-5px);
+    }
+
+    section{
+      padding:100px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .section-title span{
+      color:#d1d5db;
+      letter-spacing:4px;
+      text-transform:uppercase;
+      font-size:13px;
+    }
+
+    .section-title h2{
+      font-family:'Orbitron',sans-serif;
+      font-size:clamp(38px,5vw,60px);
+      margin-top:10px;
+    }
+
+    .glass{
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:30px;
+      padding:35px;
+      backdrop-filter:blur(20px);
+    }
+
+    .about-grid{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:25px;
+    }
+
+    .glass p{
+      line-height:1.9;
+      color:#cbd5e1;
+      margin-bottom:16px;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+    }
+
+    .stat{
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:24px;
+      padding:25px;
+    }
+
+    .stat h3{
+      font-size:42px;
+      font-family:'Orbitron',sans-serif;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+
+    .project{
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:28px;
+      overflow:hidden;
+      transition:.3s;
+    }
+
+    .project:hover{
+      transform:translateY(-8px);
+    }
+
+    .project-top{
+      height:180px;
+      background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(75,85,99,.35));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-family:'Orbitron',sans-serif;
+      font-size:24px;
+      font-weight:900;
+      text-align:center;
+      padding:20px;
+    }
+
+    .project-content{
+      padding:25px;
+    }
+
+    .project-content p{
+      color:#cbd5e1;
+      line-height:1.8;
+      margin:15px 0;
+    }
+
+    .project-content a{
+      color:white;
+      font-weight:700;
+    }
+
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+
+    .skill{
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:20px;
+      padding:20px;
+      text-align:center;
+      font-weight:600;
+    }
+
+    footer{
+      padding:60px 0;
+      text-align:center;
+      border-top:1px solid rgba(255,255,255,.1);
+      color:#94a3b8;
+    }
+
+    @media(max-width:900px){
+      .projects,
+      .skills,
+      .about-grid{
+        grid-template-columns:1fr;
+      }
+
+      .stats{
+        grid-template-columns:1fr;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:14px;
+      }
+
+      .nav-links{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:8px 20px;
+      }
+
+      .nav-links a{
+        margin-left:0;
+      }
+    }
+
+    /* Media buying page */
+    .logo{
+      text-decoration:none;
+    }
+
+    .hero.short{
+      min-height:78vh;
+    }
+
+    .hero.short h1{
+      font-size:clamp(36px,6.5vw,76px);
+      line-height:1.15;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:24px;
+    }
+
+    .services h3{
+      font-size:21px;
+      margin-bottom:10px;
+    }
+
+    .services p{
+      margin-bottom:0;
+    }
+
+    .brands{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:20px;
+    }
+
+    .brand{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      min-height:150px;
+      padding:26px;
+      border-radius:24px;
+      border:1px solid rgba(255,255,255,.1);
+      background:rgba(255,255,255,.06);
+      color:white;
+      text-decoration:none;
+      transition:.3s;
+    }
+
+    a.brand:hover,
+    a.brand:focus-visible{
+      transform:translateY(-6px);
+      border-color:rgba(255,255,255,.35);
+    }
+
+    .brand h3{
+      font-family:'Orbitron',sans-serif;
+      font-size:20px;
+    }
+
+    .brand p{
+      color:#cbd5e1;
+      margin-top:6px;
+    }
+
+    .brand span{
+      color:#9ca3af;
+      font-size:14px;
+      margin-top:10px;
+    }
+
+    @media(max-width:900px){
+      section{
+        padding:70px 0;
+      }
+
+      .services{
+        grid-template-columns:1fr;
+      }
+
+      .brands{
+        grid-template-columns:1fr 1fr;
+        gap:14px;
+      }
+
+      .brand{
+        padding:18px;
+        min-height:130px;
+        overflow-wrap:anywhere;
+      }
+
+      .brand h3{
+        font-size:16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+  <a href="index.html" class="logo">Kareem Hasna</a>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#brands">Brands</a>
+  </div>
+</nav>
+
+<section class="hero short">
+
+<div>
+  <div class="tag">Owner of Karizma Media</div>
+
+  <h1>
+    Media Buyer &amp;
+    <span class="gradient">Agency Owner</span>
+  </h1>
+
+  <p>
+    I run paid ads and content through my agency, Karizma Media, and have worked with 15+ successful businesses in Lebanon.
+  </p>
+
+  <div class="buttons">
+    <a href="#brands" class="btn btn-main">See the Brands</a>
+    <a href="index.html#projects" class="btn btn-outline">Websites I Built</a>
+  </div>
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="section-title">
+<span>Services</span>
+<h2>What I Do</h2>
+</div>
+
+<div class="services">
+
+<div class="glass">
+<h3>Paid Campaigns</h3>
+<p>Planning, launching and managing ads on Meta (Facebook and Instagram) and TikTok.</p>
+</div>
+
+<div class="glass">
+<h3>Local Targeting</h3>
+<p>Ads aimed at the areas and audiences each business actually serves.</p>
+</div>
+
+<div class="glass">
+<h3>Ad Creative</h3>
+<p>Video scripts, shoots and social content made to run as ads.</p>
+</div>
+
+<div class="glass">
+<h3>Tracking &amp; Landing Pages</h3>
+<p>Pixels, WhatsApp conversion events and websites that turn clicks into customers.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certifications">
+
+<div class="section-title">
+<span>Certifications</span>
+<h2>Certified In Ads</h2>
+</div>
+
+<div class="services">
+
+<div class="glass">
+<h3>Meta Blueprint Certificate</h3>
+<p>Meta's training program for advertising on Facebook and Instagram.</p>
+</div>
+
+<div class="glass">
+<h3>Coursera Certificate</h3>
+<p>Ads and Meta management.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="brands">
+
+<div class="section-title">
+<span>15+ Businesses</span>
+<h2>Brands I've Worked With</h2>
+</div>
+
+<div class="brands">
+
+<a href="https://www.instagram.com/b_cutz.lb/" target="_blank" rel="noopener" class="brand">
+<h3>B-Cutz</h3>
+<p>Barbershop</p>
+<span>@b_cutz.lb</span>
+</a>
+
+<a href="https://www.instagram.com/pachos.lb/" target="_blank" rel="noopener" class="brand">
+<h3>Pachos</h3>
+<span>@pachos.lb</span>
+</a>
+
+<a href="https://www.instagram.com/lebgt.lb/" target="_blank" rel="noopener" class="brand">
+<h3>LebGT</h3>
+<p>Gaming marketplace</p>
+<span>@lebgt.lb</span>
+</a>
+
+<a href="https://www.instagram.com/hobfinance.lb/" target="_blank" rel="noopener" class="brand">
+<h3>HobFinance</h3>
+<p>Finance</p>
+<span>@hobfinance.lb</span>
+</a>
+
+<a href="https://www.instagram.com/checkin.lb/" target="_blank" rel="noopener" class="brand">
+<h3>Check In</h3>
+<span>@checkin.lb</span>
+</a>
+
+<a href="https://www.instagram.com/paek.lb/" target="_blank" rel="noopener" class="brand">
+<h3>Paek</h3>
+<span>@paek.lb</span>
+</a>
+
+<a href="https://www.instagram.com/point__auto/" target="_blank" rel="noopener" class="brand">
+<h3>Point Auto</h3>
+<p>Automotive</p>
+<span>@point__auto</span>
+</a>
+
+<div class="brand">
+<h3>Swan Group</h3>
+<p>Real estate</p>
+</div>
+
+<a href="https://www.instagram.com/zeinacoffeeshop/" target="_blank" rel="noopener" class="brand">
+<h3>Zeina Coffee Shop</h3>
+<p>Coffee shop</p>
+<span>@zeinacoffeeshop</span>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2 class="gradient" style="font-family:Orbitron;">
+Kareem Hasna
+</h2>
+
+<p>
+Media Buyer • Owner of Karizma Media
+</p>
+
+<p style="margin-top:10px;">
+© 2026 Kareem Hasna. All Rights Reserved.
+</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
